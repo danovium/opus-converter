@@ -2,7 +2,7 @@
 
 yeah this is a personal script that I use to convert files to opus (192kbps) as it takes up less space.
 
-Most of it was slopped, you may ignore if this is an issue for you
+Most of it was slopped, you may ignore if this is an issue for you. I have checked all the code myself and fixed things I didn't like
 
 
 ### Instructions
